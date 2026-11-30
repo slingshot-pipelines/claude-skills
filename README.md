@@ -11,20 +11,20 @@ Add the marketplace, then install any plugin from it:
 
 ```text
 /plugin marketplace add slingshot-pipelines/claude-skills
-/plugin install example@slingshot-pipelines
+/plugin install slingshot-pipelines@slingshot-pipelines
 ```
 
 Or install a plugin straight from this repository in one step:
 
 ```text
-/plugin install example --marketplace slingshot-pipelines/claude-skills
+/plugin install slingshot-pipelines --marketplace slingshot-pipelines/claude-skills
 ```
 
 ## Available plugins
 
 | Plugin | Description |
 | ------ | ----------- |
-| `example` | Template plugin showing the expected layout. Replace or remove once real plugins exist. |
+| `slingshot-pipelines` | Skills for working with Slingshot Pipelines projects. Includes `trigger-deployment`, which triggers a deployment, release, or validation by writing the current epoch timestamp to a component's `.trigger` file. |
 
 ## Repository layout
 

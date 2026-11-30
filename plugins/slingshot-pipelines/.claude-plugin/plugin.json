@@ -1,7 +1,7 @@
 {
-  "name": "example",
+  "name": "slingshot-pipelines",
   "version": "0.1.0",
-  "description": "Template plugin showing the expected layout. Replace or remove once real plugins exist.",
+  "description": "Skills for working with Slingshot Pipelines projects and components.",
   "author": {
     "name": "Slingshot Pipelines",
     "url": "https://github.com/slingshot-pipelines"

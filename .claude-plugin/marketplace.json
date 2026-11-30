@@ -11,11 +11,11 @@
   },
   "plugins": [
     {
-      "name": "example",
-      "source": "./plugins/example",
-      "description": "Template plugin showing the expected layout. Replace or remove once real plugins exist.",
+      "name": "slingshot-pipelines",
+      "source": "./plugins/slingshot-pipelines",
+      "description": "Skills for working with Slingshot Pipelines projects and components.",
       "version": "0.1.0",
-      "category": "template"
+      "category": "productivity"
     }
   ]
 }

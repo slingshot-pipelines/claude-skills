@@ -14,7 +14,7 @@
       "name": "slingshot-pipelines",
       "source": "./plugins/slingshot-pipelines",
       "description": "Skills for working with Slingshot Pipelines projects and components.",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "category": "productivity"
     }
   ]

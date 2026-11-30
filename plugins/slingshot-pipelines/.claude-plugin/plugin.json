@@ -1,6 +1,6 @@
 {
   "name": "slingshot-pipelines",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Skills for working with Slingshot Pipelines projects and components.",
   "author": {
     "name": "Slingshot Pipelines",

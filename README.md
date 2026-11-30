@@ -24,7 +24,7 @@ Or install a plugin straight from this repository in one step:
 
 | Plugin | Description |
 | ------ | ----------- |
-| `slingshot-pipelines` | Skills for working with Slingshot Pipelines projects. Includes `trigger-deployment`, which triggers a deployment, release, or validation by writing the current epoch timestamp to a component's `.trigger` file. |
+| `slingshot-pipelines` | Skills for working with Slingshot Pipelines projects. Includes `trigger-deployment`, which triggers a deployment, release, or validation by writing the current epoch timestamp to a component's `.trigger` file, and `add-component`, which registers a new component and updates the PR and push workflows for it. |
 
 ## Repository layout
 

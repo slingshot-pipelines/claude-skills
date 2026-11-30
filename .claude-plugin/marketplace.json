@@ -1,0 +1,21 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "slingshot-pipelines",
+  "owner": {
+    "name": "Slingshot Pipelines",
+    "url": "https://github.com/slingshot-pipelines"
+  },
+  "metadata": {
+    "description": "Claude Code skills and plugins for Slingshot Pipelines",
+    "pluginRoot": "./plugins"
+  },
+  "plugins": [
+    {
+      "name": "example",
+      "source": "./plugins/example",
+      "description": "Template plugin showing the expected layout. Replace or remove once real plugins exist.",
+      "version": "0.1.0",
+      "category": "template"
+    }
+  ]
+}

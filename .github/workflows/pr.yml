@@ -62,10 +62,14 @@ jobs:
       COMPONENT: ${{ matrix.COMPONENT }}
     secrets: inherit
 
+  check-marketplace:
+    uses: ./.github/workflows/check-marketplace.yml
+
   pr-ready:
     needs:
       - detect-changes
       - check-components
+      - check-marketplace
       - check-github-workflows
       - check-github-action
     runs-on: ubuntu-latest

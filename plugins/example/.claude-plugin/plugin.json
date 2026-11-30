@@ -1,0 +1,11 @@
+{
+  "name": "example",
+  "version": "0.1.0",
+  "description": "Template plugin showing the expected layout. Replace or remove once real plugins exist.",
+  "author": {
+    "name": "Slingshot Pipelines",
+    "url": "https://github.com/slingshot-pipelines"
+  },
+  "repository": "https://github.com/slingshot-pipelines/claude-skills",
+  "license": "MIT"
+}

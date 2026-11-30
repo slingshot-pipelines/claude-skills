@@ -1,0 +1,11 @@
+{
+  "name": "slingshot-pipelines",
+  "version": "0.2.0",
+  "description": "Skills for working with Slingshot Pipelines projects and components.",
+  "author": {
+    "name": "Slingshot Pipelines",
+    "url": "https://github.com/slingshot-pipelines"
+  },
+  "repository": "https://github.com/slingshot-pipelines/claude-skills",
+  "license": "MIT"
+}
